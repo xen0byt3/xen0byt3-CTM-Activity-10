@@ -1,0 +1,68 @@
+Logs:
+Hostname: kalinuxy
+IP Address: 10.172.10.1
+
+User Activity Logs:
+help
+ip a
+ip route
+ip a
+hostname -I
+ping 8.8.8.8
+ping https://www.sinrevilo.moc
+traceroute https://www.sinrevilo.moc
+
+netstat https://www.sinrevilo.moc
+netstat -tulnp
+ping https://www.xeno-byte.moc
+traceroute https://www.xeno-byte.moc
+netstat -tulnp
+ping https://www.gi4nt-tcr.moc
+traceroute https://www.gi4nt-tcr.moc
+nslookup https://www.gi4nt-tcr.moc
+nslookup https://www.xeno-byte.moc
+ping https://www.xeno-byte.moc
+nslookup https://www.gi4nt-tcr.moc
+nslookup https://www.sinrevilo.moc
+dig https://www.sinrevilo.moc
+dig https://www.xeno-byte.moc
+dig https://www.gi4nt-tcr.moc
+nmap https://www.gi4nt-tcr.moc
+nmap https://www.xeno-byte.moc
+nmap https://www.sinrevilo.moc
+nmap -sV https://www.gi4nt-tcr.moc
+help
+nslookup  192.168.1.57
+nslookup 192.168.1.57
+nmap -A https://www.xeno-byte.moc
+arp-scan --localnet
+sudo arp-scan --localnet
+tcpdump -i any
+help
+curl https://www.xeno-byte.moc
+sudo curl https://www.xeno-byte.moc
+curl google.com
+ip a
+nslookup google.com
+sudo nslookup https://www.xeno-byte.moc
+nslookup https://www.xeno-byte.moc
+nc 10.172.10.1 90
+nc 10.172.10.1:90
+nc 10.172.10.1 80
+help
+traceroute 10.172.10.1
+tcpdump -i wlan0
+whois 192.168.1.38
+whois 10.172.10.1
+ip a
+whois 10.172.10.1
+whois 10.172.10.1 80
+help
+curl -I https://www.gi4nt-tcr.moc
+netstat -tulnp
+ls
+cat activity_log.txt
+cat activity_real.txt
+cat activity_10_log.txt
+ls
+wget activity_10_log.txt
